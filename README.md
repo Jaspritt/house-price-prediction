@@ -41,8 +41,8 @@ sydney-house-analytics/
 ## How to install
 ### Clone the repository:
  ```bash
- git clone 
- cd 
+ git clone https://github.com/Jaspritt/house-price-prediction
+ cd house-price-prediction
  ```
 
 ### Install dependencies:
