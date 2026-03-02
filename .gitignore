@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# Data
+data/*.csv
+data/*.xlsx
+
+# Models
+models/*.pkl
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
